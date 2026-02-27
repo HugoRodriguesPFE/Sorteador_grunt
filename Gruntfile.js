@@ -86,7 +86,7 @@ module.exports = function(grunt){
         clean:['prebuild'],
         uglify: {
             target: {
-                files:{
+                files: {
                     'dist/scripts/main.min.js': 'src/scripts/main.js'
                 }
             }
